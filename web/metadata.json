@@ -1,0 +1,10 @@
+{
+  "name": "Zenvy",
+  "description": "Comprehensive event discovery and hosting platform for Tanzania.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
