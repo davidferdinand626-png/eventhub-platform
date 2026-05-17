@@ -25,6 +25,8 @@ import ProfileScreen from '../screens/main/ProfileScreen';
 // Event screens
 import EventDetailScreen from '../screens/events/EventDetailScreen';
 import CreateEventScreen from '../screens/events/CreateEventScreen';
+import OrganizerProfileScreen from '../screens/events/OrganizerProfileScreen';
+import EditProfileScreen from '../screens/main/EditProfileScreen';
 import NotificationsScreen from '../screens/NotificationsScreen';
 
 const Stack = createNativeStackNavigator();
@@ -155,6 +157,8 @@ export default function Navigation() {
         <Stack.Screen name="CreateEvent" component={CreateEventScreen} options={{ animation: 'slide_from_bottom' }} />
         <Stack.Screen name="Search" component={SearchScreen} />
         <Stack.Screen name="Notifications" component={NotificationsScreen} />
+        <Stack.Screen name="OrganizerProfile" component={OrganizerProfileScreen} />
+        <Stack.Screen name="EditProfile" component={EditProfileScreen} />
       </Stack.Navigator>
     </NavigationContainer>
   );
