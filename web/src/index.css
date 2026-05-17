@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+@import "tailwindcss";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  
+  --color-brand-background: #0a0a0a;
+  --color-brand-surface: #111111;
+  --color-brand-surface-elevated: #181818;
+  --color-brand-border: #1e1e1e;
+  --color-brand-border-subtle: #141414;
+  
+  --color-brand-accent: #C8FF57;
+  --color-brand-accent-dim: rgba(200, 255, 87, 0.12);
+  --color-brand-accent-border: rgba(200, 255, 87, 0.4);
+  
+  --color-brand-text-primary: #f0efe8;
+  --color-brand-text-secondary: #888890;
+  --color-brand-text-muted: #444458;
+  
+  --color-brand-live: #ff4d4d;
+  --color-brand-live-dim: rgba(255, 77, 77, 0.15);
+  --color-brand-live-border: rgba(255, 77, 77, 0.4);
+
+  --shadow-accent-glow: 0 0 15px rgba(200, 255, 87, 0.3);
+  --shadow-accent-lift: 0 10px 30px rgba(200, 255, 87, 0.2);
+  --shadow-glass: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+}
+
+@layer base {
+  body {
+    @apply bg-brand-background text-brand-text-primary font-sans antialiased selection:bg-brand-accent selection:text-black;
+  }
+}
+
+@layer components {
+  .glass {
+    @apply bg-brand-background/60 backdrop-blur-xl border border-white/10 shadow-glass;
+  }
+
+  .text-artistic-display {
+    @apply font-black italic tracking-tighter leading-none;
+  }
+  
+  .card-artistic {
+    @apply border border-brand-border rounded-[2rem] bg-brand-surface overflow-hidden transition-all duration-500 hover:border-brand-accent/50;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+.markdown-body {
+  @apply text-brand-text-primary prose prose-invert;
+}
+
